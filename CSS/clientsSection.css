@@ -1,0 +1,14 @@
+.clients-section{
+    height: 190px;
+    h3{
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 44px;
+        color:#4D4D4D ;
+    }
+    p{
+        font-size: 16px;
+        line-height: 24px;
+        color:#717171 ;
+    }
+}

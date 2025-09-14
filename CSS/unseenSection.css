@@ -1,0 +1,34 @@
+.unseen-section{
+    height: 433px;
+    h3 {
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 44px;
+        color: #4d4d4d;
+    }
+    p{
+        font-size: 14px;
+        line-height: 20px;
+        color: #717171;
+    }
+    .btn-outline-primary{
+        width: 151px;
+        height: 52px;
+        border-radius: 4px;
+        background-color: #4CAF4F;
+        border: #4CAF4F;
+        color: #FFF;
+    }
+    .btn-outline-primary:hover{
+        background-color: transparent;
+        border: 1px solid #4CAF4F;
+        color: #4CAF4F;
+    }
+}
+
+h3{
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    color: #ab0000;
+}

@@ -1,0 +1,55 @@
+.nav-link{
+    color: #18191F;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3sec ;
+    margin-right: 20px;
+}
+
+.nav-link:hover{
+    color: #4CAF4F !important;
+}
+
+.btn-primary{
+    width: 77px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    color: #4CAF4F;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.btn-primary:hover{
+    background-color: #4CAF4F;
+    color: white;
+}
+
+.btn-secondary{
+    font-size: 14px;
+    width: 91px;
+    border: 1px solid #4CAF4F;
+    height: 40px;
+    background-color: #4CAF4F;
+    color: white;
+}
+
+.btn-secondary:hover{
+    background-color: transparent;
+    color: #4CAF4F;
+    border: 1px solid #4CAF4F;
+}
+
+.bg-navbar-section{
+    background-color: #F5F7FA;
+}
+
+.btn-primary.focus, .btn-primary:focus{
+    background-color: #4CAF4F;
+    box-shadow: 0 0 0 0.2rem rgba(76, 175, 80, 0.5);
+}
+
+.btn-primary:not(:disabled):not(.disabled).active, .btn-primary:not(:disabled):not(.disabled):active, .show>.btn-primary.dropdown-toggle{
+    background-color: #4CAF4F;
+    box-shadow: 0 0 0 0.2rem rgba(76, 175, 80, 0.5);
+}

@@ -1,0 +1,30 @@
+.hero-section{
+    background-color: #F5F7FA;
+    height: 599px;
+}
+
+.header{
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 76px;
+    color: #4D4D4D;
+
+    .h-secondary{
+        color: #4CAF4F;
+    }
+}
+
+.hero-paraghraph{
+    font-size: 16px;
+    line-height: 24px;
+    color: #717171;
+}
+.btn-sucess{
+    width: 128px;
+    height: 52px;
+    border-radius: 4px !important;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #fff;
+}

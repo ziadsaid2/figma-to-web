@@ -1,0 +1,61 @@
+.body-business {
+    background-color: #F5F7FA;
+    padding: 0;
+    height: 288PX;
+}
+
+.header-business {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 44px;
+    color: #4D4D4D;
+    width: 408PX;
+    height: 88PX;
+
+    .h-secondary-business {
+        color: #4CAF4F;
+    }
+
+}
+
+.hero-paraghraph-business {
+    font-size: 16px;
+    line-height: 24px;
+    color: #18191F;
+    font-weight: 400;
+
+}
+
+.Icon-business {
+    height: 100%;
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+}
+
+.num-business {
+    font-size: 28px;
+    line-height: 36px;
+    font-weight: 700;
+    height: 60px;
+    width: 100%;
+    margin: 0;
+    span {
+        color: #717171;
+        font-size: 16px !important;
+        line-height: 24px;
+        font-weight: 400;
+    }
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+
+}
+
+.ff {
+    height: 160px;
+    width: 100%;
+
+}
